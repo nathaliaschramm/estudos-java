@@ -16,10 +16,10 @@ public class Exercicio4 {
 
         System.out.println("Salário por hora: ");
         double salarioHora = sc.nextDouble();
-        sc.close();
 
         double calculoSalario = horasTrabalhadas * salarioHora;
         System.out.println("Número do funcionário: " + numeroFuncionario);
         System.out.printf("Salário = R$ %.2f%n", calculoSalario);
+        sc.close();
     }
 }

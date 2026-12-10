@@ -17,7 +17,6 @@ public class Exercicio6 {
         float a = sc.nextFloat();
         float b = sc.nextFloat();
         float c = sc.nextFloat();
-        sc.close();
 
         //a) a área do triângulo retângulo que tem A por base e C por altura.
         double areaTriangulo = (a * c) / 2;
@@ -38,5 +37,6 @@ public class Exercicio6 {
         //e) a área do retângulo que tem lados A e B.
         double areaRetangulo = a * b;
         System.out.printf("Retângulo: %.3f%n", areaRetangulo);
+        sc.close();
     }
 }

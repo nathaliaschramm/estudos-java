@@ -19,12 +19,12 @@ public class Exercicio5 {
         int codigoPecaDois = sc.nextInt();
         int quantidadePecaDois = sc.nextInt();
         double valorUnitarioPecaDois = sc.nextDouble();
-        sc.close();
 
         double totalPecaUm = quantidadePecaUm * valorUnitarioPecaUm;
         double totalPecaDois = quantidadePecaDois * valorUnitarioPecaDois;
 
         double totalAPagar = totalPecaUm + totalPecaDois;
         System.out.printf("Valor a pagar: R$ %.2f%n", totalAPagar);
+        sc.close();
     }
 }

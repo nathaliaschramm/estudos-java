@@ -14,10 +14,9 @@ public class Exercicio3 {
         int b = sc.nextInt();
         int c = sc.nextInt();
         int d = sc.nextInt();
-        sc.close();
 
         int diferenca = (a * b - c * d);
         System.out.println("A diferença do produto de A e B pelo produto de C e D é: " + diferenca);
-
+        sc.close();
     }
 }
