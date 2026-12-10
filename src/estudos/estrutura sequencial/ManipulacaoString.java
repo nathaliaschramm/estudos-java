@@ -1,5 +1,3 @@
-package estudos;
-
 public class ManipulacaoString {
     public static void main(String[] args) {
         String x = "Olá mundo, esse é o novo mundo";

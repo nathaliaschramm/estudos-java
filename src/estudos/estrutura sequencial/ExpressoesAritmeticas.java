@@ -1,5 +1,3 @@
-package estudos;
-
 public class ExpressoesAritmeticas {
     public static void main(String[] args) {
         int expressao1 = 2 * 6 / 3;

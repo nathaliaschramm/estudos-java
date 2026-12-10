@@ -1,5 +1,3 @@
-package estudos;
-
 import java.util.Scanner;
 
 public class ScannerEstudo {
