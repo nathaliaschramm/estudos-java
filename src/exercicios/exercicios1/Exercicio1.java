@@ -13,10 +13,10 @@ public class Exercicio1 {
 
         System.out.println("Digite um valor para B: ");
         int b = sc.nextInt();
-        sc.close();
 
         int soma = a + b;
         System.out.println("Soma de a + b = " + soma);
-
+        //prof colocou aqui no final
+        sc.close();
     }
 }
